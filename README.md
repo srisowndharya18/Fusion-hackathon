@@ -36,5 +36,10 @@ Project Details
 - Project Title: Automatic Rain Protecting Clothesline
 
 Conclusion
-
+-----------
 This project provides an automatic solution to protect clothes from unexpected rainfall and reduces manual effort.
+
+## Project Prototype
+
+! [Automatic Rain Protecting Clothesline ]
+(hackathon.jpeg)
