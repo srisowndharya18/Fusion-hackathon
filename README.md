@@ -41,5 +41,4 @@ This project provides an automatic solution to protect clothes from unexpected r
 
 ## Project Prototype
 
-![Automatic Rain Protecting Clothesline]
-(hackathon.jpeg)
+![Automatic Rain Protecting Clothesline](hackathon.jpeg)
